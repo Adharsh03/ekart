@@ -1,0 +1,188 @@
+import { ProductProps } from "@/types/ProductProps";
+
+export const Products: ProductProps[] = [
+  {
+    id: 1,
+    title: "Apple AirPods Pro 2",
+    description:
+      "Next-generation in-ear noise-cancelling wireless earbuds with superior sound quality and adaptive ANC.",
+    price: 399.99,
+    rating: 4.5,
+    quantity: 1,
+    image: [
+      "/airpods/main.png",
+      "/airpods/1.png",
+      "/airpods/2.jpg",
+      "/airpods/3.jpg",
+    ],
+    specifications: {
+      type: "In-ear wireless earbuds",
+      noiseCancellation: "Active Noise Cancellation + Transparency Mode",
+      batteryLife: "Up to 6 hours (30 hours with case)",
+      connectivity: "Bluetooth 5.3",
+      charging: "MagSafe / Wireless / Lightning",
+      compatibility: "iOS, macOS, iPadOS",
+    },
+  },
+  {
+    id: 2,
+    title: "Canon EOS R5",
+    description:
+      "A high-performance mirrorless camera with a 45MP full-frame sensor, 8K video recording, and advanced autofocus.",
+    price: 3899.99,
+    rating: 4.5,
+    quantity: 1,
+    image: [
+      "/camera/main.png",
+      "/camera/1.jpg",
+      "/camera/2.jpg",
+      "/camera/3.jpg",
+    ],
+    specifications: {
+      sensor: "45MP Full-Frame CMOS",
+      video: "8K RAW @ 30fps, 4K @ 120fps",
+      stabilization: "In-body 5-axis IBIS",
+      mount: "RF Lens Mount",
+      connectivity: "Wi-Fi, Bluetooth",
+      storage: "CFexpress + SD",
+    },
+  },
+  {
+    id: 3,
+    title: "PlayStation 5",
+    description:
+      "Next-generation gaming console delivering ultra-fast load times and immersive 4K gaming.",
+    price: 499.99,
+    rating: 4.5,
+    quantity: 1,
+    image: [
+      "/ps5/main.png",
+      "/ps5/1.jpg",
+      "/ps5/2.jpg",
+      "/ps5/3.jpg",
+    ],
+    specifications: {
+      storage: "825GB NVMe SSD",
+      resolution: "Up to 4K @ 120Hz",
+      cpu: "AMD Zen 2 (8-core)",
+      gpu: "RDNA 2 (10.3 TFLOPS)",
+      connectivity: "Wi-Fi 6, Bluetooth 5.1",
+      included: "DualSense Controller",
+    },
+  },
+  {
+    id: 4,
+    title: "Samsung Galaxy S23",
+    description:
+      "Flagship smartphone with a stunning AMOLED display, Snapdragon 8 Gen 2, and advanced cameras.",
+    price: 799.99,
+    rating: 4.5,
+    quantity: 1,
+    image: [
+      "/s23/main.png",
+      "/s23/1.jpg",
+      "/s23/2.jpg",
+      "/s23/3.jpg",
+    ],
+    specifications: {
+      display: "6.1\" Dynamic AMOLED 2X (120Hz)",
+      processor: "Snapdragon 8 Gen 2",
+      camera: "50MP + 12MP + 10MP Triple Camera",
+      battery: "3900mAh",
+      storage: "128GB / 256GB",
+      os: "Android 13",
+    },
+  },
+  {
+    id: 5,
+    title: "Bose QuietComfort 45",
+    description:
+      "Noise-cancelling wireless over-ear headphones designed for premium comfort and rich audio.",
+    rating: 4.6,
+    price: 329.99,
+    quantity: 1,
+    image: [
+      "/bose/main.png",
+      "/bose/1.jpg",
+      "/bose/2.jpg",
+      "/bose/3.jpg",
+    ],
+    specifications: {
+      type: "Over-ear",
+      noiseCancellation: "Active Noise Cancellation",
+      batteryLife: "24 hours",
+      charging: "USB-C",
+      connectivity: "Bluetooth 5.1",
+      weight: "240g",
+    },
+  },
+  {
+    id: 6,
+    title: "Sony WF-1000XM5",
+    description:
+      "Premium noise-cancelling true wireless earbuds with industry-leading sound and comfort.",
+    rating: 4.7,
+    price: 299.99,
+    quantity: 1,
+    image: [
+      "/sony/main.png",
+      "/sony/1.jpg",
+      "/sony/2.jpg",
+      "/sony/3.jpg",
+    ],
+    specifications: {
+      type: "In-ear wireless earbuds",
+      noiseCancellation: "Industry-leading ANC",
+      batteryLife: "8 hours (24 hours with case)",
+      connectivity: "Bluetooth 5.3",
+      drivers: "8.4mm Dynamic Driver X",
+      charging: "USB-C + Wireless",
+    },
+  },
+  {
+    id: 7,
+    title: "ASUS ROG Zephyrus G16",
+    description:
+      "High-performance gaming laptop with RTX graphics and a premium lightweight design.",
+    rating: 4.5,
+    price: 1999.99,
+    quantity: 1,
+    image: [
+      "/rog/main.jpg",
+      "/rog/1.jpg",
+      "/rog/2.jpg",
+      "/rog/3.jpg",
+    ],
+    specifications: {
+      display: "16\" QHD+ 240Hz",
+      processor: "Intel Core i9",
+      graphics: "NVIDIA RTX 4070",
+      ram: "16GB / 32GB",
+      storage: "1TB SSD",
+      weight: "1.9kg",
+    },
+  },
+  {
+    id: 8,
+    title: "Garmin Venu 2",
+    description:
+      "Advanced GPS smartwatch with extensive fitness tracking and long battery life.",
+    rating: 4.4,
+    price: 349.99,
+    quantity: 1,
+    image: [
+      "/garmin/main.png",
+      "/garmin/1.jpg",
+      "/garmin/2.jpg",
+      "/garmin/3.jpg",
+    ],
+    specifications: {
+      display: "AMOLED 1.3\"",
+      sensors: "Heart Rate, SpO2, GPS, Stress",
+      batteryLife: "Up to 11 days (Smartwatch mode)",
+      waterResistance: "5 ATM",
+      connectivity: "Bluetooth, ANT+, Wi-Fi",
+      sportsModes: "25+ Preloaded Sports Apps",
+    },
+  },
+];

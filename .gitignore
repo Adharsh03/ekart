@@ -1,0 +1,32 @@
+# Node Modules
+ecart/node_modules/
+backend/node_modules/
+
+#Environment files
+.env
+.env.local
+.env.production
+.env.development
+backend/.env
+ecart/.env
+
+#Logs
+npm-debug.log*
+
+.next/
+out/
+dist/
+build/
+ecart/.next/
+ecart/out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript build
+*.tsbuildinfo
+
+# Cache
+.cache/
+.next/cache/
